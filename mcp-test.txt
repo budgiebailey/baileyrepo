@@ -1,2 +1,0 @@
-MCP write test — contents write permission confirmed.
-Written by Lili on 2026-12-15.
